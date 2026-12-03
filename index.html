@@ -1,0 +1,2283 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>傻大壮你真厉害_全文免费阅读_都市励志小说</title>
+  <meta name="description" content="傻大壮你真厉害全文免费阅读，提供完整章节目录、人物关系梳理与读者书评。适合喜欢都市逆袭、热血成长题材的读者追更与讨论。">
+  <meta name="keywords" content="都市逆袭小说,热血成长故事,章节目录,读者书评,免费追更">
+  <style>
+    /* ---------- 全局变量与重置 ---------- */
+    :root {
+      --brand: #c44536;
+      --brand-dark: #9e2f23;
+      --brand-light: #fef0ed;
+      --ink: #1e1e1e;
+      --ink-soft: #4a4a4a;
+      --ink-mute: #6f6f6f;
+      --surface: #ffffff;
+      --surface-soft: #f8f6f3;
+      --surface-warm: #fcf9f6;
+      --border: #e6e0d9;
+      --border-soft: #f0ebe5;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.06);
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+      --font-serif: "Songti SC", "Noto Serif SC", Georgia, serif;
+      --sticky-offset: 104px;
+      --max-width: 1280px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--sticky-offset);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--surface-soft);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    ul,
+    ol {
+      list-style: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    /* 焦点可见 */
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    /* ---------- 吸顶公告条 ---------- */
+    .announce-bar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: var(--brand-dark);
+      color: #fff;
+      font-size: 0.82rem;
+      letter-spacing: 0.02em;
+      padding: 7px 16px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .announce-bar span {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 1px 10px;
+      border-radius: 20px;
+      margin-right: 8px;
+      font-size: 0.72rem;
+    }
+
+    /* ---------- 吸顶页头 ---------- */
+    .site-header {
+      position: sticky;
+      top: 32px;
+      z-index: 55;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      height: 64px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .logo-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--brand), #e27a5a);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 2px 8px rgba(196, 69, 54, 0.28);
+    }
+
+    .logo-mark svg {
+      width: 22px;
+      height: 22px;
+      fill: #fff;
+    }
+
+    .brand-name {
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .brand-name em {
+      font-style: normal;
+      color: var(--brand);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      flex: 1;
+    }
+
+    .header-nav a {
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      font-weight: 500;
+      transition: background 0.18s, color 0.18s;
+      white-space: nowrap;
+    }
+
+    .header-nav a:hover {
+      background: var(--brand-light);
+      color: var(--brand-dark);
+    }
+
+    .header-search {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      padding: 4px 6px 4px 16px;
+      flex-shrink: 0;
+    }
+
+    .header-search input {
+      border: none;
+      background: transparent;
+      font-size: 0.86rem;
+      width: 150px;
+      padding: 6px 0;
+      color: var(--ink);
+      outline: none;
+    }
+
+    .header-search input::placeholder {
+      color: #b0a89f;
+    }
+
+    .header-search button {
+      background: var(--brand);
+      color: #fff;
+      border-radius: 30px;
+      padding: 6px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: background 0.18s;
+    }
+
+    .header-search button:hover {
+      background: var(--brand-dark);
+    }
+
+    /* 手机菜单按钮 */
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      place-items: center;
+    }
+
+    .menu-toggle svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--ink);
+      stroke-width: 2;
+      fill: none;
+    }
+
+    /* ---------- 首屏 ---------- */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(160deg, #2e1a14 0%, #4a2a20 42%, #7a3a28 100%);
+      color: #fff;
+      padding: 72px 24px 64px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 82% 18%, rgba(255, 180, 130, 0.22) 0%, transparent 52%),
+        radial-gradient(circle at 12% 88%, rgba(196, 69, 54, 0.28) 0%, transparent 48%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #f0b8a6;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 5px 14px;
+      border-radius: 30px;
+      margin-bottom: 22px;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.6rem, 5.4vw, 4.2rem);
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero h1 span {
+      color: #ffb89e;
+    }
+
+    .hero-desc {
+      font-size: 1.02rem;
+      line-height: 1.85;
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 560px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--brand);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 13px 28px;
+      border-radius: 50px;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 6px 20px rgba(196, 69, 54, 0.4);
+    }
+
+    .btn-primary:hover {
+      background: #d95543;
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 13px 26px;
+      border-radius: 50px;
+      transition: background 0.2s;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-poster {
+      width: 100%;
+      max-width: 340px;
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      background: #3a2018;
+    }
+
+    .hero-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: -14px;
+      right: -8px;
+      background: #ffcf5c;
+      color: #3a2018;
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 8px 18px;
+      border-radius: 30px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+      transform: rotate(-2deg);
+    }
+
+    /* ---------- 主布局 ---------- */
+    .layout {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 24px 0;
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr) 260px;
+      gap: 32px;
+      align-items: start;
+    }
+
+    /* ---------- 左侧频道索引 ---------- */
+    .channel-rail {
+      position: sticky;
+      top: var(--sticky-offset);
+      align-self: start;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 18px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .channel-rail h2 {
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-mute);
+      font-weight: 700;
+      padding: 0 6px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 10px;
+    }
+
+    .channel-rail ul {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .channel-rail a {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      font-weight: 500;
+      transition: background 0.16s, color 0.16s;
+    }
+
+    .channel-rail a:hover {
+      background: var(--brand-light);
+      color: var(--brand-dark);
+    }
+
+    .channel-rail a.channel-active {
+      background: var(--brand);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* ---------- 中间主内容区 ---------- */
+    .main-content {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 46px;
+    }
+
+    .section-block {
+      scroll-margin-top: var(--sticky-offset);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      position: relative;
+      padding-left: 14px;
+    }
+
+    .section-head h2::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 5px;
+      height: 22px;
+      border-radius: 3px;
+      background: var(--brand);
+    }
+
+    .section-head .section-more {
+      font-size: 0.82rem;
+      color: var(--brand);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .section-head .section-more:hover {
+      text-decoration: underline;
+    }
+
+    /* 领域概览 */
+    .overview-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 28px 30px;
+      box-shadow: var(--shadow-sm);
+      font-size: 0.95rem;
+      line-height: 1.9;
+      color: var(--ink-soft);
+    }
+
+    .overview-card p + p {
+      margin-top: 14px;
+    }
+
+    .overview-card strong {
+      color: var(--brand-dark);
+      font-weight: 700;
+    }
+
+    /* 精选内容卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .content-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.22s, transform 0.22s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .content-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+    }
+
+    .card-thumb {
+      aspect-ratio: 4 / 3;
+      background: var(--surface-warm);
+      overflow: hidden;
+    }
+
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+
+    .content-card:hover .card-thumb img {
+      transform: scale(1.04);
+    }
+
+    .card-body {
+      padding: 16px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .card-type {
+      align-self: flex-start;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--brand-dark);
+      background: var(--brand-light);
+      padding: 3px 9px;
+      border-radius: 20px;
+    }
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+
+    .card-desc {
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: var(--ink-mute);
+      flex: 1;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .card-tags span {
+      font-size: 0.68rem;
+      color: var(--ink-mute);
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
+      padding: 2px 8px;
+      border-radius: 20px;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.72rem;
+      color: #9a928a;
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-soft);
+    }
+
+    /* 最新更新列表 */
+    .update-list {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .update-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border-soft);
+      transition: background 0.15s;
+    }
+
+    .update-item:last-child {
+      border-bottom: none;
+    }
+
+    .update-item:hover {
+      background: var(--surface-warm);
+    }
+
+    .update-index {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #d6c8bc;
+      min-width: 30px;
+      line-height: 1.3;
+    }
+
+    .update-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .update-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .update-summary {
+      font-size: 0.8rem;
+      color: var(--ink-mute);
+      line-height: 1.6;
+    }
+
+    .update-time {
+      font-size: 0.72rem;
+      color: #b3a89f;
+      white-space: nowrap;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* 分类入口 */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .category-chip {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 16px 14px;
+      transition: border-color 0.18s, box-shadow 0.18s;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .category-chip:hover {
+      border-color: var(--brand);
+      box-shadow: 0 4px 14px rgba(196, 69, 54, 0.1);
+    }
+
+    .category-chip .cat-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    .category-chip .cat-count {
+      font-size: 0.72rem;
+      color: var(--ink-mute);
+    }
+
+    /* 深度解析 */
+    .deep-dive {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 32px 34px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .deep-dive h3 {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 24px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .deep-dive h3:first-child {
+      margin-top: 0;
+    }
+
+    .deep-dive p {
+      font-size: 0.93rem;
+      line-height: 1.9;
+      color: var(--ink-soft);
+      margin-bottom: 12px;
+    }
+
+    .deep-dive ul {
+      margin: 8px 0 14px 4px;
+      padding-left: 18px;
+      list-style: disc;
+      color: var(--ink-soft);
+      font-size: 0.9rem;
+      line-height: 1.85;
+    }
+
+    .deep-dive ul li::marker {
+      color: var(--brand);
+    }
+
+    .deep-dive strong {
+      color: var(--brand-dark);
+    }
+
+    /* 体验指南步骤 */
+    .guide-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
+    }
+
+    .guide-step {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+
+    .guide-step .step-num {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--brand-light);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .guide-step h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .guide-step p {
+      font-size: 0.82rem;
+      line-height: 1.75;
+      color: var(--ink-mute);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-list details {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 0 20px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .faq-list summary {
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 16px 0;
+      cursor: pointer;
+      color: var(--ink);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .faq-list summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-list summary::after {
+      content: "+";
+      font-size: 1.3rem;
+      color: var(--brand);
+      font-weight: 400;
+      transition: transform 0.2s;
+    }
+
+    .faq-list details[open] summary::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      font-size: 0.86rem;
+      line-height: 1.85;
+      color: var(--ink-soft);
+      padding: 0 0 18px;
+      border-top: 1px solid var(--border-soft);
+      padding-top: 14px;
+    }
+
+    /* 用户评论 */
+    .comment-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 14px;
+    }
+
+    .comment-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .comment-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .comment-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f0c4b8, #c44536);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    .comment-nick {
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--ink);
+    }
+
+    .comment-text {
+      font-size: 0.82rem;
+      line-height: 1.72;
+      color: var(--ink-soft);
+    }
+
+    .comment-stars {
+      color: #e8a33d;
+      font-size: 0.72rem;
+      letter-spacing: 1px;
+    }
+
+    /* 相关资讯 */
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .news-item {
+      display: flex;
+      gap: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.2s;
+    }
+
+    .news-item:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .news-thumb {
+      width: 140px;
+      flex-shrink: 0;
+      background: var(--surface-warm);
+    }
+
+    .news-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      min-height: 100px;
+    }
+
+    .news-body {
+      padding: 14px 18px 14px 0;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .news-title {
+      font-weight: 700;
+      font-size: 0.93rem;
+      margin-bottom: 5px;
+      color: var(--ink);
+    }
+
+    .news-summary {
+      font-size: 0.8rem;
+      color: var(--ink-mute);
+      line-height: 1.65;
+    }
+
+    .news-date {
+      font-size: 0.7rem;
+      color: #b3a89f;
+      margin-top: 6px;
+    }
+
+    /* 相关推荐标签索引 */
+    .tag-index {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag-index a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 40px;
+      padding: 8px 18px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-soft);
+      transition: all 0.18s;
+    }
+
+    .tag-index a:hover {
+      background: var(--brand-light);
+      border-color: var(--brand);
+      color: var(--brand-dark);
+    }
+
+    .tag-index a .tag-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--brand);
+      flex-shrink: 0;
+    }
+
+    /* 热门榜单 */
+    .ranking-list {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .rank-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--border-soft);
+      transition: background 0.15s;
+    }
+
+    .rank-item:last-child {
+      border-bottom: none;
+    }
+
+    .rank-item:hover {
+      background: var(--surface-warm);
+    }
+
+    .rank-num {
+      font-family: var(--font-serif);
+      font-weight: 900;
+      font-size: 1.1rem;
+      color: #d6c8bc;
+      width: 26px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .rank-item:nth-child(1) .rank-num {
+      color: #e8a33d;
+    }
+
+    .rank-item:nth-child(2) .rank-num {
+      color: #b0b0b0;
+    }
+
+    .rank-item:nth-child(3) .rank-num {
+      color: #c98a5e;
+    }
+
+    .rank-name {
+      flex: 1;
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+
+    .rank-heat {
+      font-size: 0.75rem;
+      color: var(--brand);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* ---------- 右侧辅助栏 ---------- */
+    .sidebar {
+      position: sticky;
+      top: var(--sticky-offset);
+      align-self: start;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .side-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .side-card h3 {
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .side-card h3::before {
+      content: "";
+      width: 4px;
+      height: 14px;
+      border-radius: 2px;
+      background: var(--brand);
+    }
+
+    .side-hot-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .side-hot-list li {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 0.83rem;
+      line-height: 1.5;
+    }
+
+    .side-hot-list .hot-idx {
+      font-weight: 800;
+      color: #d6c8bc;
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      min-width: 16px;
+    }
+
+    .side-hot-list li:nth-child(-n + 3) .hot-idx {
+      color: var(--brand);
+    }
+
+    .side-hot-list a {
+      color: var(--ink-soft);
+      transition: color 0.15s;
+    }
+
+    .side-hot-list a:hover {
+      color: var(--brand-dark);
+    }
+
+    .side-update-stream {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .stream-item {
+      font-size: 0.8rem;
+      line-height: 1.6;
+      padding-left: 12px;
+      border-left: 2px solid var(--border);
+      color: var(--ink-soft);
+    }
+
+    .stream-item strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .stream-item .stream-time {
+      display: block;
+      font-size: 0.7rem;
+      color: #b3a89f;
+      margin-top: 2px;
+    }
+
+    /* 搜索结果反馈 */
+    .search-feedback {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+      display: none;
+    }
+
+    .search-feedback.active {
+      display: block;
+      padding-top: 20px;
+    }
+
+    .search-feedback-inner {
+      background: #fff8e6;
+      border: 1px solid #f0dca8;
+      border-radius: var(--radius-sm);
+      padding: 12px 18px;
+      font-size: 0.85rem;
+      color: #7a5f1e;
+    }
+
+    .search-feedback-inner strong {
+      font-weight: 800;
+    }
+
+    /* ---------- 页尾 ---------- */
+    .site-footer {
+      margin-top: 60px;
+      background: #2a1a14;
+      color: rgba(255, 255, 255, 0.72);
+      padding: 52px 24px 32px;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr 1fr;
+      gap: 36px;
+    }
+
+    .footer-brand .brand-name {
+      color: #fff;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-brand .brand-name em {
+      color: #ffb89e;
+    }
+
+    .footer-brand p {
+      font-size: 0.82rem;
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.55);
+      max-width: 300px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col a {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.6);
+      transition: color 0.16s;
+    }
+
+    .footer-col a:hover {
+      color: #ffb89e;
+    }
+
+    .footer-bottom {
+      max-width: var(--max-width);
+      margin: 36px auto 0;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.4);
+      line-height: 1.7;
+    }
+
+    /* ---------- 响应式 ---------- */
+    @media (max-width: 1120px) {
+      .layout {
+        grid-template-columns: 170px minmax(0, 1fr);
+      }
+
+      .sidebar {
+        display: none;
+      }
+
+      .category-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 34px;
+      }
+
+      .hero-poster {
+        max-width: 260px;
+      }
+
+      .hero-visual {
+        justify-content: flex-start;
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .channel-rail {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        padding: 12px 14px;
+      }
+
+      .channel-rail h2 {
+        display: none;
+      }
+
+      .channel-rail ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+
+      .channel-rail a {
+        padding: 6px 12px;
+        font-size: 0.84rem;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 740px) {
+      :root {
+        --sticky-offset: 94px;
+      }
+
+      .announce-bar {
+        font-size: 0.74rem;
+        padding: 6px 12px;
+      }
+
+      .header-inner {
+        padding: 0 16px;
+        gap: 12px;
+        height: 58px;
+        flex-wrap: wrap;
+      }
+
+      .brand-name {
+        font-size: 1.02rem;
+      }
+
+      .header-nav {
+        display: none;
+      }
+
+      .header-search {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .header-search input {
+        width: 100%;
+      }
+
+      .menu-toggle {
+        display: grid;
+      }
+
+      .header-nav.mobile-open {
+        display: flex;
+        position: absolute;
+        top: 58px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 12px 16px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+      }
+
+      .hero {
+        padding: 48px 18px 44px;
+      }
+
+      .hero h1 {
+        font-size: clamp(2rem, 9vw, 2.8rem);
+      }
+
+      .hero-desc {
+        font-size: 0.92rem;
+      }
+
+      .layout {
+        padding: 28px 16px 0;
+      }
+
+      .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .news-item {
+        flex-direction: column;
+        gap: 0;
+      }
+
+      .news-thumb {
+        width: 100%;
+        height: 150px;
+      }
+
+      .news-body {
+        padding: 12px 16px 16px;
+      }
+
+      .overview-card,
+      .deep-dive {
+        padding: 22px 18px;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .comment-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .header-search {
+        padding-left: 10px;
+      }
+
+      .header-search button {
+        padding: 6px 10px;
+        font-size: 0.74rem;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 吸顶公告条 -->
+  <div class="announce-bar" role="status">
+    <span>更新</span>本周新增 9 章 · 第 214 章「天台对峙」已上线
+  </div>
+
+  <!-- 吸顶页头 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-logo" href="#top" aria-label="傻大壮你真厉害 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z"/></svg>
+        </span>
+        <span class="brand-name">傻大壮<em>你真厉害</em></span>
+      </a>
+
+      <nav class="header-nav" id="mainNav" aria-label="主导航">
+        <a href="#overview">作品概览</a>
+        <a href="#featured">精选章节</a>
+        <a href="#updates">最新更新</a>
+        <a href="#categories">分类导航</a>
+        <a href="#deep-dive">深度解析</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+
+      <form class="header-search" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜章节、角色、标签…" aria-label="搜索章节或角色">
+        <button type="submit">搜索</button>
+      </form>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- 搜索反馈 -->
+  <div class="search-feedback" id="searchFeedback" aria-live="polite"></div>
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">都市逆袭 · 热血成长</div>
+        <h1>傻大壮你真厉害</h1>
+        <p class="hero-desc">
+          一个被全厂当作笑话的胖子，从流水线杂工一路硬刚成技术总监。这里有完整的章节目录、人物关系图谱与读者真实书评，帮你判断从哪一章入坑最值。
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#featured">免费阅读精选章节</a>
+          <a class="btn-ghost" href="#deep-dive">看深度解析</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure class="hero-poster">
+          <img src="https://picsum.photos/seed/shadazhuang-cover12/400/600" alt="傻大壮你真厉害小说封面图" width="400" height="600" loading="lazy">
+        </figure>
+        <span class="hero-badge">全文免费</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主布局：三栏门户 -->
+  <div class="layout">
+
+    <!-- 左侧频道索引 -->
+    <aside class="channel-rail" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <ul>
+        <li><a href="#overview" class="channel-active">作品概览</a></li>
+        <li><a href="#featured">精选章节</a></li>
+        <li><a href="#updates">最新更新</a></li>
+        <li><a href="#categories">分类导航</a></li>
+        <li><a href="#deep-dive">深度解析</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#comments">读者评论</a></li>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#ranking">热门榜单</a></li>
+      </ul>
+    </aside>
+
+    <!-- 中间主内容 -->
+    <main class="main-content">
+
+      <!-- 1. 领域概览 -->
+      <section class="section-block" id="overview">
+        <div class="section-head">
+          <h2>作品概览：傻大壮你真厉害</h2>
+        </div>
+        <div class="overview-card">
+          <p>
+            <strong>傻大壮你真厉害</strong>是一部聚焦都市底层逆袭的热血成长小说。主角“傻大壮”本名刘大壮，因体型和憨厚性格被工友调侃，却凭着对机械的直觉和一股不服输的狠劲，在工厂技术比武中一路逆袭。故事主线围绕他从杂工到技术总监的晋升展开，同时穿插与工友、管理层、竞争对手之间的人情博弈。
+          </p>
+          <p>
+            目前作品已更新至第 214 章，核心看点集中在三个方向：一是<strong>车间技术攻坚</strong>，每次设备故障都藏着一次翻身机会；二是<strong>厂内人际关系</strong>，师傅老周、对手赵志强、工友小四川等角色各有立场；三是<strong>家庭与自我认同</strong>，胖子人设带来的自嘲与和解贯穿始终。适合喜欢工厂职场、技术流逆袭和爽感节奏的读者追更。
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="section-block" id="featured">
+        <div class="section-head">
+          <h2>精选章节推荐</h2>
+          <a class="section-more" href="#updates">查看全部更新 →</a>
+        </div>
+        <div class="card-grid">
+
+          <article class="content-card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-ch01/400/300" alt="第1章 流水线上的胖子 章节封面" width="400" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-type">开篇章节</span>
+              <h3 class="card-title">第 1 章 · 流水线上的胖子</h3>
+              <p class="card-desc">刘大壮在装配线上被组长当众奚落，却因一次卡料事故显露出对齿轮咬合的异常直觉，为逆袭埋下第一个伏笔。</p>
+              <div class="card-tags"><span>入坑首选</span><span>工厂职场</span><span>人物出场</span></div>
+              <div class="card-meta"><span>阅读 4.2 万</span><span>评分 9.1</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-ch18/400/300" alt="第18章 老师傅的偏心 章节封面" width="400" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-type">转折章节</span>
+              <h3 class="card-title">第 18 章 · 老师傅的偏心</h3>
+              <p class="card-desc">老周把压箱底的维修笔记塞给大壮，却要求他一个月内修好三台报废机床。师徒线正式铺开，技术流读者必看。</p>
+              <div class="card-tags"><span>师徒线</span><span>技术攻坚</span><span>成长转折</span></div>
+              <div class="card-meta"><span>阅读 3.1 万</span><span>评分 8.9</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-ch67/400/300" alt="第67章 技术比武大会 章节封面" width="400" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-type">高潮章节</span>
+              <h3 class="card-title">第 67 章 · 技术比武大会</h3>
+              <p class="card-desc">全厂技术比武，大壮用土办法解决进口设备故障，对手赵志强当场黑脸。全书第一个大爽点，适合先看这段试读。</p>
+              <div class="card-tags"><span>爽点密集</span><span>比武大会</span><span>对手戏</span></div>
+              <div class="card-meta"><span>阅读 5.8 万</span><span>评分 9.4</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-ch132/400/300" alt="第132章 小四川的难处 章节封面" width="400" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-type">情感章节</span>
+              <h3 class="card-title">第 132 章 · 小四川的难处</h3>
+              <p class="card-desc">工友小四川家里出事，大壮第一次用自己攒下的技术奖金帮人。这条支线让主角从“爽”走向“立得住”。</p>
+              <div class="card-tags"><span>工友情</span><span>人物弧光</span><span>慢节奏</span></div>
+              <div class="card-meta"><span>阅读 2.4 万</span><span>评分 8.7</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-ch180/400/300" alt="第180章 竞聘演讲 章节封面" width="400" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-type">职场进阶</span>
+              <h3 class="card-title">第 180 章 · 竞聘演讲</h3>
+              <p class="card-desc">大壮第一次站上竞聘台，紧张到忘词，却用一张手绘的设备改造草图赢回全场。职场线最真实的一章。</p>
+              <div class="card-tags"><span>竞聘</span><span>职场真实感</span><span>手绘草图</span></div>
+              <div class="card-meta"><span>阅读 3.6 万</span><span>评分 9.0</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-ch214/400/300" alt="第214章 天台对峙 章节封面" width="400" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-type">最新更新</span>
+              <h3 class="card-title">第 214 章 · 天台对峙</h3>
+              <p class="card-desc">赵志强把大壮约到天台摊牌，两人从互怼到沉默。最新章把对手线推到明面，追更读者已在评论区吵翻。</p>
+              <div class="card-tags"><span>最新剧情</span><span>对手摊牌</span><span>高能对话</span></div>
+              <div class="card-meta"><span>阅读 1.2 万</span><span>评分 8.8</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="section-block" id="updates">
+        <div class="section-head">
+          <h2>最新更新与动态</h2>
+          <span class="section-more">每日 18:00 更新</span>
+        </div>
+        <div class="update-list">
+          <div class="update-item">
+            <span class="update-index">01</span>
+            <div class="update-body">
+              <div class="update-title">第 214 章 · 天台对峙</div>
+              <div class="update-summary">赵志强摊牌，大壮第一次正面回应“装傻”的质疑。</div>
+            </div>
+            <span class="update-time">12 月 3 日</span>
+          </div>
+          <div class="update-item">
+            <span class="update-index">02</span>
+            <div class="update-body">
+              <div class="update-title">第 213 章 · 图纸上的陷阱</div>
+              <div class="update-summary">新设备图纸出现异常标注，大壮连夜核对发现被人动过手脚。</div>
+            </div>
+            <span class="update-time">12 月 2 日</span>
+          </div>
+          <div class="update-item">
+            <span class="update-index">03</span>
+            <div class="update-body">
+              <div class="update-title">第 212 章 · 老周退休</div>
+              <div class="update-summary">师傅老周正式退休，临走前把工具箱钥匙交给大壮。</div>
+            </div>
+            <span class="update-time">12 月 1 日</span>
+          </div>
+          <div class="update-item">
+            <span class="update-index">04</span>
+            <div class="update-body">
+              <div class="update-title">第 211 章 · 小四川回来了</div>
+              <div class="update-summary">离开三个月的工友小四川重新出现在厂门口。</div>
+            </div>
+            <span class="update-time">11 月 30 日</span>
+          </div>
+          <div class="update-item">
+            <span class="update-index">05</span>
+            <div class="update-body">
+              <div class="update-title">第 210 章 · 车间夜话</div>
+              <div class="update-summary">大壮与班长深夜检修，聊起各自进厂第一天的糗事。</div>
+            </div>
+            <span class="update-time">11 月 29 日</span>
+          </div>
+          <div class="update-item">
+            <span class="update-index">06</span>
+            <div class="update-body">
+              <div class="update-title">第 209 章 · 奖金风波</div>
+              <div class="update-summary">技术改进奖金分配名单公示，大壮的名字被挤出前三。</div>
+            </div>
+            <span class="update-time">11 月 28 日</span>
+          </div>
+          <div class="update-item">
+            <span class="update-index">07</span>
+            <div class="update-body">
+              <div class="update-title">第 208 章 · 进口设备罢工</div>
+              <div class="update-summary">新到的进口产线突然停机，厂家工程师三天没修好。</div>
+            </div>
+            <span class="update-time">11 月 27 日</span>
+          </div>
+          <div class="update-item">
+            <span class="update-index">08</span>
+            <div class="update-body">
+              <div class="update-title">第 207 章 · 赵志强升职</div>
+              <div class="update-summary">对手赵志强抢先一步升任副主任，大壮被调去守仓库。</div>
+            </div>
+            <span class="update-time">11 月 26 日</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="section-block" id="categories">
+        <div class="section-head">
+          <h2>分类入口</h2>
+        </div>
+        <div class="category-grid">
+          <a class="category-chip" href="#featured">
+            <span class="cat-name">都市逆袭</span>
+            <span class="cat-count">38 章 · 核心主线</span>
+          </a>
+          <a class="category-chip" href="#featured">
+            <span class="cat-name">工厂职场</span>
+            <span class="cat-count">52 章 · 车间博弈</span>
+          </a>
+          <a class="category-chip" href="#featured">
+            <span class="cat-name">技术攻坚</span>
+            <span class="cat-count">26 章 · 设备维修</span>
+          </a>
+          <a class="category-chip" href="#featured">
+            <span class="cat-name">师徒传承</span>
+            <span class="cat-count">18 章 · 老周线</span>
+          </a>
+          <a class="category-chip" href="#featured">
+            <span class="cat-name">对手交锋</span>
+            <span class="cat-count">31 章 · 赵志强线</span>
+          </a>
+          <a class="category-chip" href="#featured">
+            <span class="cat-name">工友情谊</span>
+            <span class="cat-count">22 章 · 小四川线</span>
+          </a>
+          <a class="category-chip" href="#featured">
+            <span class="cat-name">家庭关系</span>
+            <span class="cat-count">14 章 · 父母线</span>
+          </a>
+          <a class="category-chip" href="#featured">
+            <span class="cat-name">自我认同</span>
+            <span class="cat-count">13 章 · 胖子人设</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="section-block" id="deep-dive">
+        <div class="section-head">
+          <h2>深度解析：这本书的看点在哪</h2>
+        </div>
+        <div class="deep-dive">
+          <h3>技术流逆袭的“可信爽感”</h3>
+          <p>
+            <strong>傻大壮你真厉害</strong>最突出的特点是“爽得讲道理”。主角每次翻身几乎都靠具体的机械直觉和维修经验，而不是天降系统。比如第 67 章技术比武，他用一根铜丝替代烧毁的传感器触点，这个细节让懂行的读者直呼真实。相比纯打脸文，它的爽点建立在“别人修不好、他能修好”的可验证逻辑上。
+          </p>
+          <h3>配角不是工具人</h3>
+          <p>
+            书中几个关键配角都有自己的利益诉求：
+          </p>
+          <ul>
+            <li><strong>老周</strong>：技术过硬但胆小怕事，教大壮手艺却不敢公开支持他。</li>
+            <li><strong>赵志强</strong>：并非纯反派，他的竞争手段有现实职场逻辑，后期有立场反转。</li>
+            <li><strong>小四川</strong>：负责提供底层工友视角，让主线不至于悬浮。</li>
+          </ul>
+          <p>
+            这些角色让“傻大壮你真厉害”的逆袭不是一个人的独角戏，而是一张车间关系网的博弈。
+          </p>
+          <h3>节奏与阅读取舍</h3>
+          <p>
+            前 20 章铺垫较慢，适合喜欢人物细节的读者；第 60—90 章是全书的爽点密集区；第 180 章之后职场线加重，家庭线和工友线穿插变多。如果只想看技术攻坚，可以优先读带“设备”“图纸”“维修”标签的章节。
+          </p>
+        </div>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section class="section-block" id="guide">
+        <div class="section-head">
+          <h2>阅读指南：怎么入坑最值</h2>
+        </div>
+        <div class="guide-steps">
+          <div class="guide-step">
+            <div class="step-num">01</div>
+            <h4>先读第 1 章定基调</h4>
+            <p>看是否接受工厂车间背景和胖子自嘲式幽默，这是全书的气质底色。</p>
+          </div>
+          <div class="guide-step">
+            <div class="step-num">02</div>
+            <h4>跳读第 67 章爽点</h4>
+            <p>技术比武大会是全书第一个大高潮，能快速判断喜不喜欢技术流逆袭的写法。</p>
+          </div>
+          <div class="guide-step">
+            <div class="step-num">03</div>
+            <h4>补第 132 章看人物</h4>
+            <p>小四川这条线决定你能不能接受慢节奏的情感戏，喜欢快节奏的可跳过。</p>
+          </div>
+          <div class="guide-step">
+            <div class="step-num">04</div>
+            <h4>追第 180 章后职场线</h4>
+            <p>从竞聘演讲开始，故事重心从修设备转向管人，口味会明显变化。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="section-block" id="faq">
+        <div class="section-head">
+          <h2>常见问题</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>傻大壮你真厉害一般多久更新一章？</summary>
+            <div class="faq-answer">目前稳定日更一章，更新时间在每天 18:00 前后。遇到大章节或剧情节点偶有加更，公告条会提前预告。</div>
+          </details>
+          <details>
+            <summary>第一次看从哪一章开始比较好？</summary>
+            <div class="faq-answer">建议从第 1 章按顺序读，前 20 章的人物关系是后面爽点的前提。如果只想试口味，可以直接看第 67 章技术比武大会，再回头补前文。</div>
+          </details>
+          <details>
+            <summary>傻大壮和赵志强有什么区别？</summary>
+            <div class="faq-answer">大壮靠直觉和动手经验解决问题，赵志强靠流程和人脉往上走。前者偏技术流爽感，后者代表现实职场里的另一种生存方式，两人后期并非简单的正邪对立。</div>
+          </details>
+          <details>
+            <summary>这本书有感情线吗？</summary>
+            <div class="faq-answer">有，但占比不高。主要感情线出现在第 100 章之后，与质检员林小雨的互动为辅助线，不抢技术主线。</div>
+          </details>
+          <details>
+            <summary>工厂职场类小说的评判标准通常是什么？</summary>
+            <div class="faq-answer">主要看三点：技术细节是否可信、人物动机是否符合职场逻辑、爽点是否建立在真实能力之上。这本在前两点上评价较好，第三点是其核心卖点。</div>
+          </details>
+          <details>
+            <summary>全文免费阅读是真的吗？</summary>
+            <div class="faq-answer">是的，目前全部已发布章节均可免费阅读，无需付费解锁。后续如有调整会通过公告条说明。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="section-block" id="comments">
+        <div class="section-head">
+          <h2>读者评论</h2>
+        </div>
+        <div class="comment-grid">
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">老</span>
+              <span class="comment-nick">老张看车间</span>
+            </div>
+            <p class="comment-text">第 67 章那个铜丝替代触点的细节太真实了，干过维修的一眼就知道作者懂行。</p>
+            <span class="comment-stars">★★★★★</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">夜</span>
+              <span class="comment-nick">夜班小刘</span>
+            </div>
+            <p class="comment-text">前 20 章节奏确实慢，差点弃了，坚持到技术比武才真香。</p>
+            <span class="comment-stars">★★★★☆</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">小</span>
+              <span class="comment-nick">小四川老乡</span>
+            </div>
+            <p class="comment-text">小四川那条线看哭了，工友情写得不油腻，难得。</p>
+            <span class="comment-stars">★★★★★</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">赵</span>
+              <span class="comment-nick">赵主任观察员</span>
+            </div>
+            <p class="comment-text">赵志强不算坏人，职场里这种人太多了，作者没把他写成纸片反派，好评。</p>
+            <span class="comment-stars">★★★★☆</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">追</span>
+              <span class="comment-nick">追更不停歇</span>
+            </div>
+            <p class="comment-text">第 214 章天台对峙信息量好大，感觉赵志强后面要洗白。</p>
+            <span class="comment-stars">★★★★★</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">胖</span>
+              <span class="comment-nick">胖子的春天</span>
+            </div>
+            <p class="comment-text">胖子人设的自嘲很真实，不是那种硬凹的幽默，看着舒服。</p>
+            <span class="comment-stars">★★★★☆</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">设</span>
+              <span class="comment-nick">设备科老王</span>
+            </div>
+            <p class="comment-text">第 208 章进口设备罢工那段，厂家工程师修三天没修好，现实里真有这种事。</p>
+            <span class="comment-stars">★★★★★</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">路</span>
+              <span class="comment-nick">路过打酱油</span>
+            </div>
+            <p class="comment-text">感情线有点多余，看到林小雨出场就想跳，技术流不香吗。</p>
+            <span class="comment-stars">★★★☆☆</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">车</span>
+              <span class="comment-nick">车间一枝花</span>
+            </div>
+            <p class="comment-text">老周退休那章看得心里空落落的，师徒线收得不错。</p>
+            <span class="comment-stars">★★★★★</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">新</span>
+              <span class="comment-nick">新来的学徒</span>
+            </div>
+            <p class="comment-text">刚入坑，请问竞聘演讲那章在第几章？评论区说很好看。</p>
+            <span class="comment-stars">★★★★☆</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">冷</span>
+              <span class="comment-nick">冷静分析帝</span>
+            </div>
+            <p class="comment-text">爽点密度在 60 到 90 章最高，后面职场线变重，节奏换挡有点明显。</p>
+            <span class="comment-stars">★★★★☆</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">大</span>
+              <span class="comment-nick">大壮铁粉</span>
+            </div>
+            <p class="comment-text">傻大壮你真厉害这书名起得土，但内容真不土，技术细节吊打一堆同类型。</p>
+            <span class="comment-stars">★★★★★</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">看</span>
+              <span class="comment-nick">看热闹不嫌大</span>
+            </div>
+            <p class="comment-text">我就想知道天台对峙之后赵志强会不会被调走，蹲一个后续。</p>
+            <span class="comment-stars">★★★★☆</span>
+          </div>
+
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="comment-avatar">工</span>
+              <span class="comment-nick">工装裤青年</span>
+            </div>
+            <p class="comment-text">第 180 章竞聘忘词那段太真实了，我第一次述职也这样。</p>
+            <span class="comment-stars">★★★★★</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="section-block" id="news">
+        <div class="section-head">
+          <h2>相关资讯</h2>
+        </div>
+        <div class="news-list">
+
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-news01/600/400" alt="傻大壮你真厉害第214章更新资讯配图" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-title">第 214 章「天台对峙」上线，对手线进入摊牌阶段</div>
+              <p class="news-summary">赵志强与刘大壮在天台正面交锋，本章信息量被读者称为“全书对手线转折点”。</p>
+              <div class="news-date">2026 年 12 月 3 日</div>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-news02/600/400" alt="工厂职场类小说热度趋势配图" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-title">工厂职场题材回暖，技术流逆袭类作品阅读量上升</div>
+              <p class="news-summary">近三个月站内“工厂”“车间”“技术比武”等标签搜索量增长明显，傻大壮你真厉害位列同类前列。</p>
+              <div class="news-date">2026 年 11 月 29 日</div>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-news03/600/400" alt="老周角色讨论社区焦点配图" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-title">读者社区热议“老周该不该早点站出来”</div>
+              <p class="news-summary">第 212 章老周退休后，评论区围绕他前期是否过于保守展开讨论，相关回帖超过 400 条。</p>
+              <div class="news-date">2026 年 11 月 27 日</div>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-news04/600/400" alt="竞聘演讲章节读者二次讨论配图" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-title">第 180 章竞聘演讲被多次重温，手绘草图成讨论焦点</div>
+              <p class="news-summary">不少读者表示这一章“职场真实感拉满”，手绘设备改造草图的描写被反复引用。</p>
+              <div class="news-date">2026 年 11 月 24 日</div>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-news05/600/400" alt="小四川支线读者评价配图" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-title">小四川支线获好评，读者呼吁增加工友群像戏</div>
+              <p class="news-summary">第 132 章之后，工友线成为评论区高频词，部分读者希望后续多写车间群像日常。</p>
+              <div class="news-date">2026 年 11 月 20 日</div>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/shadazhuang-news06/600/400" alt="全文免费阅读规则说明配图" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-title">全文免费阅读规则说明：已发布章节无需付费</div>
+              <p class="news-summary">平台确认傻大壮你真厉害全部已发布章节保持免费，后续更新不设付费墙，具体以公告为准。</p>
+              <div class="news-date">2026 年 11 月 15 日</div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="section-block" id="related">
+        <div class="section-head">
+          <h2>相关推荐：延伸阅读方向</h2>
+        </div>
+        <div class="tag-index">
+          <a href="#featured"><span class="tag-dot"></span>工厂维修技术流</a>
+          <a href="#featured"><span class="tag-dot"></span>车间师徒传承故事</a>
+          <a href="#featured"><span class="tag-dot"></span>胖子主角逆袭文</a>
+          <a href="#featured"><span class="tag-dot"></span>职场竞聘与晋升线</a>
+          <a href="#featured"><span class="tag-dot"></span>进口设备攻坚章节</a>
+          <a href="#featured"><span class="tag-dot"></span>工友群像日常</a>
+          <a href="#featured"><span class="tag-dot"></span>赵志强对手线合集</a>
+          <a href="#featured"><span class="tag-dot"></span>老周退休前后章节</a>
+        </div>
+      </section>
+
+      <!-- 11. 热门榜单 -->
+      <section class="section-block" id="ranking">
+        <div class="section-head">
+          <h2>本章节热度榜</h2>
+        </div>
+        <div class="ranking-list">
+          <div class="rank-item">
+            <span class="rank-num">1</span>
+            <span class="rank-name">第 67 章 · 技术比武大会</span>
+            <span class="rank-heat">热度 9.6</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-num">2</span>
+            <span class="rank-name">第 214 章 · 天台对峙</span>
+            <span class="rank-heat">热度 9.4</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-num">3</span>
+            <span class="rank-name">第 1 章 · 流水线上的胖子</span>
+            <span class="rank-heat">热度 9.2</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-num">4</span>
+            <span class="rank-name">第 180 章 · 竞聘演讲</span>
+            <span class="rank-heat">热度 9.0</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-num">5</span>
+            <span class="rank-name">第 18 章 · 老师傅的偏心</span>
+            <span class="rank-heat">热度 8.8</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-num">6</span>
+            <span class="rank-name">第 132 章 · 小四川的难处</span>
+            <span class="rank-heat">热度 8.5</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右侧辅助栏 -->
+    <aside class="sidebar" aria-label="辅助信息">
+      <div class="side-card">
+        <h3>热门章节速览</h3>
+        <ul class="side-hot-list">
+          <li><span class="hot-idx">1</span><a href="#featured">第 67 章 · 技术比武大会</a></li>
+          <li><span class="hot-idx">2</span><a href="#featured">第 214 章 · 天台对峙</a></li>
+          <li><span class="hot-idx">3</span><a href="#featured">第 1 章 · 流水线上的胖子</a></li>
+          <li><span class="hot-idx">4</span><a href="#featured">第 180 章 · 竞聘演讲</a></li>
+          <li><span class="hot-idx">5</span><a href="#featured">第 18 章 · 老师傅的偏心</a></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <h3>更新动态流</h3>
+        <div class="side-update-stream">
+          <div class="stream-item">
+            <strong>第 214 章上线</strong> 天台对峙，赵志强摊牌
+            <span class="stream-time">12 月 3 日 18:02</span>
+          </div>
+          <div class="stream-item">
+            <strong>第 213 章上线</strong> 图纸被人动手脚
+            <span class="stream-time">12 月 2 日 18:05</span>
+          </div>
+          <div class="stream-item">
+            <strong>第 212 章上线</strong> 老周退休交钥匙
+            <span class="stream-time">12 月 1 日 17:58</span>
+          </div>
+          <div class="stream-item">
+            <strong>第 211 章上线</strong> 小四川重新出现
+            <span class="stream-time">11 月 30 日 18:10</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <h3>阅读小贴士</h3>
+        <div style="font-size:0.8rem;line-height:1.75;color:var(--ink-mute);">
+          <p>按顺序读前 20 章建立人物关系，再跳到第 67 章感受第一个大爽点，之后可自由选读技术线或职场线。</p>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- 页尾 -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="brand-name">傻大壮<em>你真厉害</em></div>
+        <p>聚焦工厂车间与都市逆袭的热血成长小说，提供完整章节目录、人物关系梳理与读者真实书评。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#overview">作品概览</a></li>
+          <li><a href="#featured">精选章节</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#categories">分类入口</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>阅读辅助</h4>
+        <ul>
+          <li><a href="#deep-dive">深度解析</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#ranking">热门榜单</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">读者评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#related">延伸推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 傻大壮你真厉害 · 小说品牌站。章节数据与读者评论均为示例内容，用于展示页面结构。</span>
+      <span>全文免费阅读 · 每日 18:00 更新</span>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // 移动端菜单
+      var menuToggle = document.getElementById('menuToggle');
+      var mainNav = document.getElementById('mainNav');
+      if (menuToggle && mainNav) {
+        menuToggle.addEventListener('click', function() {
+          var expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+          menuToggle.setAttribute('aria-expanded', String(!expanded));
+          mainNav.classList.toggle('mobile-open');
+        });
+
+        mainNav.addEventListener('click', function(e) {
+          if (e.target.tagName === 'A') {
+            mainNav.classList.remove('mobile-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // 搜索功能
+      var searchForm = document.getElementById('searchForm');
+      var searchInput = document.getElementById('searchInput');
+      var feedback = document.getElementById('searchFeedback');
+
+      if (searchForm && searchInput && feedback) {
+        searchForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          var q = searchInput.value.trim();
+          if (!q) {
+            feedback.classList.remove('active');
+            feedback.innerHTML = '';
+            return;
+          }
+          var lowerQ = q.toLowerCase();
+          var found = [];
+
+          // 收集所有带文本的可搜索元素
+          var candidates = document.querySelectorAll('.card-title, .update-title, .comment-nick, .news-title, .rank-name, .cat-name, .side-hot-list a, .faq-list summary');
+          candidates.forEach(function(el) {
+            if (el.textContent.toLowerCase().indexOf(lowerQ) !== -1) {
+              found.push(el.textContent.trim());
+            }
+          });
+
+          // 去重
+          found = found.filter(function(item, idx, arr) {
+            return arr.indexOf(item) === idx;
+          });
+
+          if (found.length > 0) {
+            var items = found.slice(0, 6).map(function(t) { return '<li>' + t + '</li>'; }).join('');
+            feedback.innerHTML = '<div class="search-feedback-inner"><strong>找到 ' + found.length + ' 条相关结果：</strong><ul style="margin-top:8px;padding-left:18px;list-style:disc;">' + items + '</ul></div>';
+          } else {
+            feedback.innerHTML = '<div class="search-feedback-inner">没有找到与“' + q.replace(/</g, '&lt;').replace(/>/g, '&gt;') + '”相关的内容，试试“技术比武”“老周”“小四川”“竞聘”等关键词。</div>';
+          }
+          feedback.classList.add('active');
+          feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        // 清空时隐藏反馈
+        searchInput.addEventListener('input', function() {
+          if (!searchInput.value.trim()) {
+            feedback.classList.remove('active');
+            feedback.innerHTML = '';
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+                                                                                          </html>
